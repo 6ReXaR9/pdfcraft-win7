@@ -10,3 +10,6 @@ plan/
 # A craft-fonts checkout used as the optional CRAFT_FONTS_DIR build input (CI and releases put it here).
 /craft-fonts
 .claude/
+
+dist-win7/
+win7-compat/*.o
